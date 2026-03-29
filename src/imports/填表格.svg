@@ -1,0 +1,28 @@
+<svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1018_3201)">
+<rect width="26" height="26" rx="6" fill="url(#paint0_linear_1018_3201)"/>
+<path d="M20.6377 6.5H6.0127C5.56396 6.5 5.2002 6.86377 5.2002 7.3125V18.6875C5.2002 19.1362 5.56396 19.5 6.0127 19.5H20.6377C21.0864 19.5 21.4502 19.1362 21.4502 18.6875V7.3125C21.4502 6.86377 21.0864 6.5 20.6377 6.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.2002 15.0312H21.4502" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.2002 15.0312H21.4502" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.2002 10.9688H21.4502" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.2002 10.9688H21.4502" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.4814 19.5V10.9688" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.4814 19.5V10.9688" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.2002 18.6875V10.1562" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.2002 18.6875V10.1562" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.4502 18.6875V10.1562" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.4502 18.6875V10.1562" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.1689 19.5V10.9688" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.1689 19.5V10.9688" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.23145 19.5H19.4189" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1018_3201" x1="7.18651" y1="1.23476" x2="21.0303" y2="23.8224" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9B79FB"/>
+<stop offset="1" stop-color="#7348EF"/>
+</linearGradient>
+<clipPath id="clip0_1018_3201">
+<rect width="26" height="26" fill="white"/>
+</clipPath>
+</defs>
+</svg>
